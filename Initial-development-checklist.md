@@ -3,3 +3,4 @@
 - [ ] Allow multiple mono wavs (of the same length - i.e. recorded at the same time) to be combined into a single multi-wav file
 - [ ] Combine two mono files into a stereo file (just an extension of the above point really)
 - [ ] Enable conversion between file types supported by portsf
+- [ ] Bums
