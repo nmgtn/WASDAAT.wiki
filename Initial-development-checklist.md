@@ -9,4 +9,4 @@
 - [ ] When splitting multi-wavs, name resulting files sequentially
 - [ ] Allow custom starting number for sequential numbering
 - [ ] Allow user to specify project name (the 'base' filename) to which sequential numbers will be appended
-  - [ ] Default: take input filename
+  - [ ] Default: take input filename (**but** need to be careful here to make sure we don't end up writing over stuff)
