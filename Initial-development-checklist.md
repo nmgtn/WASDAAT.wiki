@@ -10,3 +10,7 @@
 - [ ] Allow custom starting number for sequential numbering
 - [ ] Allow user to specify project name (the 'base' filename) to which sequential numbers will be appended
   - [ ] Default: take input filename (**but** need to be careful here to make sure we don't end up writing over stuff)
+
+
+# Looking forward
+- [ ] Add functionality to set all the options with arguments when calling the program (for initial development, we'll just have it ask you a bunch of questions)
